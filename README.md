@@ -4,7 +4,16 @@
 
 It runs in your browser, so the first load can take a minute or two.
 
-BTP work by Lakshya: predicting the transmission magnitude and phase (S21) of a square unit cell from simulation data.
+Predicting the transmission magnitude and phase (S21) of a square unit cell from simulation data.
+
+## Project and team
+
+UG project (EC 392), *Study and Modeling of Planar Structures for High Frequency (THz) Applications*, Department of Electronics Engineering, IIT (BHU) Varanasi.
+
+- **Team:** Pratyush Mishra, Shivam Raj, Lakshya
+- **Supervisor:** Dr. Somak Bhattacharyya
+
+Lakshya later upgraded the work (December 2026): phase prediction, testing on sizes not used in training, comparison with interpolation, and the web app.
 
 ## Files
 
