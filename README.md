@@ -1,5 +1,9 @@
 # S21 prediction for a square unit cell (0.1 to 4 THz)
 
+**Live app: https://ilakshya04.github.io/btpsem7/**
+
+It runs in your browser, so the first load can take a minute or two.
+
 BTP work by Lakshya: predicting the transmission magnitude and phase (S21) of a square unit cell from simulation data.
 
 ## Files
@@ -8,7 +12,8 @@ BTP work by Lakshya: predicting the transmission magnitude and phase (S21) of a 
 |---|---|
 | `btp_s21_models.ipynb` | **Current notebook.** Trains and compares models for magnitude and phase |
 | `streamlit_app.py` | Web app: pick a size and see predicted magnitude and phase |
-| `requirements.txt` | Packages the web app needs |
+| `index.html` | Runs the web app in the browser for the live link |
+| `requirements.txt` | Packages needed to run the web app on your own computer |
 | `consolidated_s21_data.csv` | Merged simulation data, 51,051 rows |
 | `data_processor.py` | Merges the four raw exports into the CSV (`python data_processor.py`) |
 | `65_sqr_s21_*.txt` | Raw simulator exports: magnitude and phase for each sweep |
