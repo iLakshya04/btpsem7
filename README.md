@@ -7,6 +7,8 @@ BTP work by Lakshya: predicting the transmission magnitude and phase (S21) of a 
 | File | Description |
 |---|---|
 | `btp_s21_models.ipynb` | **Current notebook.** Trains and compares models for magnitude and phase |
+| `streamlit_app.py` | Web app: pick a size and see predicted magnitude and phase |
+| `requirements.txt` | Packages the web app needs |
 | `consolidated_s21_data.csv` | Merged simulation data, 51,051 rows |
 | `data_processor.py` | Merges the four raw exports into the CSV (`python data_processor.py`) |
 | `65_sqr_s21_*.txt` | Raw simulator exports: magnitude and phase for each sweep |
@@ -21,7 +23,16 @@ BTP work by Lakshya: predicting the transmission magnitude and phase (S21) of a 
 
 Each shape has 1,001 frequency points from 0.1 to 4 THz. `x` and `h` never vary together, so predictions for other combinations are not supported.
 
-## Run it
+## Web app
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+For a simulated size, the app hides that size during training and shows prediction against simulation. For other sizes it shows the prediction only. It trains one Extra trees model per sweep, so its errors differ a little from the notebook's table.
+
+## Run the notebook
 
 ```bash
 pip install numpy pandas matplotlib scikit-learn jupyter
