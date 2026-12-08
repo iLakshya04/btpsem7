@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>THz unit cell S21</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.13.0/build/style.css">
+  </head>
+  <body>
+    <div id="root">
+      <p style="font-family: sans-serif; padding: 2rem">
+        Loading the app. The first visit downloads Python into your browser, so it can take a minute.
+      </p>
+    </div>
+    <script type="module">
+      // Runs streamlit_app.py entirely in the visitor's browser (no server)
+      import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.13.0/build/stlite.js";
+      mount(
+        {
+          requirements: ["scikit-learn", "pandas", "numpy", "altair"],
+          entrypoint: "streamlit_app.py",
+          files: {
+            "streamlit_app.py": { url: "./streamlit_app.py" },
+            "consolidated_s21_data.csv": { url: "./consolidated_s21_data.csv" },
+          },
+        },
+        document.getElementById("root"),
+      );
+    </script>
+  </body>
+</html>
