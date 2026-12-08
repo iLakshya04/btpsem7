@@ -8,7 +8,8 @@ BTP work by Lakshya: predicting the transmission magnitude and phase (S21) of a 
 |---|---|
 | `btp_s21_models.ipynb` | **Current notebook.** Trains and compares models for magnitude and phase |
 | `consolidated_s21_data.csv` | Merged simulation data, 51,051 rows |
-| `data_processor.py` | Merges the raw simulator exports into the CSV. The raw exports are not in this repository |
+| `data_processor.py` | Merges the four raw exports into the CSV (`python data_processor.py`) |
+| `65_sqr_s21_*.txt` | Raw simulator exports: magnitude and phase for each sweep |
 | `btpSem74.ipynb` | Earlier notebook: magnitude only, `x` sweep only. Kept for reference |
 
 ## Data
